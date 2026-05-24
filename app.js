@@ -1,1 +1,1 @@
-console.log("Build Successful");
+console.log("Pipeline Trigger Test");
